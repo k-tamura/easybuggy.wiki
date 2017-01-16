@@ -10,7 +10,7 @@ mvn eclipse:eclipse
 * Host: localhost
 * Port: 9009
 
-## Issues which can be reproduced by EasyBuggy
+## Issues which can be reproduced by EasyBuggy now
 
  * Troubles
 
