@@ -34,7 +34,8 @@ mvn eclipse:eclipse
 
  * Errors
 
-  * ExceptionInInitializerError / NoClassDefFoundError
+  * ExceptionInInitializerError
+  * NoClassDefFoundError
   * OutOfMemoryError (Java heap space) 
   * OutOfMemoryError (Requested array size exceeds VM limit)
   * OutOfMemoryError (unable to create new native thread)
