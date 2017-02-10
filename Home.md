@@ -37,7 +37,7 @@
 
   * Integer Overflow
   * Round Off Error
-  * Truncation Error:
+  * Truncation Error
   * Loss of Trailing Digits
 
 ## To develop on eclipse:
@@ -84,6 +84,8 @@ ${CATALINA_HOME}/bin/startup.sh
 
 ## Trouble shooting
 
+EasyBuggy may not work correctly on Windows.
+
 * If you get the following error,
 ```
 [2017-02-10T10:51:12.058+0900] [Payara Micro 4.1] [WARNING] [] [javax.enterprise.web] [tid: _ThreadID=15 _ThreadName=http-thread-pool(3)] [timeMillis: 1486691472058] [levelValue: 900] [[
@@ -92,6 +94,9 @@ org.apache.jasper.JasperException: PWC6345: There is an error in invoking javac.
         at org.apache.jasper.compiler.DefaultErrorHandler.jspError(DefaultErrorHandler.java:92)
         at org.apache.jasper.compiler.ErrorDispatcher.dispatch(ErrorDispatcher.java:378)
         at org.apache.jasper.compiler.ErrorDispatcher.jspError(ErrorDispatcher.java:119)
+        at org.apache.jasper.compiler.Jsr199JavaCompiler.compile(Jsr199JavaCompiler.java:208)
+        at org.apache.jasper.compiler.Compiler.generateClass(Compiler.java:384)
+        ...
 ```
 
 then you may have to add JDK/bin to path and run JRE/bin/java.
@@ -125,4 +130,4 @@ JDWP exit error AGENT_ERROR_TRANSPORT_INIT(197): No transports initialized [debu
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
 ```
 
-then you should kill java process on task manager.
+then you should kill a java process (using task manager).
