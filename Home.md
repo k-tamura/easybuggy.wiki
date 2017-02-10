@@ -1,3 +1,45 @@
+## EasyBuggy can reproduce:
+
+ * Troubles
+
+  * Memory Leak (Java heap space)
+  * Memory Leak (PermGen space)
+  * Memory Leak (C heap space)
+  * Dead Lock (Java)
+  * Dead Lock (SQL)
+  * Endless Waiting Process
+  * Infinite Loop
+  * Redirect Loop
+  * JVM Crash (EXCEPTION_ACCESS_VIOLATION) 
+  * Network Socket Leak
+  * Database Connection Leak
+  * File Descriptor Leak 
+
+ * Vulnerabilities
+
+  * XSS
+  * SQL Injection
+
+ * Errors
+
+  * ExceptionInInitializerError
+  * NoClassDefFoundError
+  * OutOfMemoryError (Java heap space) 
+  * OutOfMemoryError (Requested array size exceeds VM limit)
+  * OutOfMemoryError (unable to create new native thread)
+  * OutOfMemoryError (GC overhead limit exceeded)
+  * OutOfMemoryError (PermGen space)
+  * OutOfMemoryError (Direct buffer memory)
+  * StackOverflowError
+  * UnsatisfiedLinkError
+
+ * Others
+
+  * Integer Overflow
+  * Round Off Error
+  * Truncation Error:
+  * Loss of Trailing Digits
+
 ## To develop on eclipse:
 
 ```bash
@@ -84,44 +126,3 @@ JDWP exit error AGENT_ERROR_TRANSPORT_INIT(197): No transports initialized [debu
 ```
 
 then you should kill java process on task manager.
-
-## EasyBuggy can reproduce:
-
- * Troubles
-
-  * Memory Leak (Java heap space)
-  * Memory Leak (PermGen space)
-  * Memory Leak (C heap space)
-  * Dead Lock (Java)
-  * Dead Lock (SQL)
-  * Endless Waiting Process
-  * Infinite Loop
-  * Redirect Loop
-  * JVM Crash (EXCEPTION_ACCESS_VIOLATION) 
-  * Network Socket Leak
-  * Database Connection Leak
-  * File Descriptor Leak 
-
- * Vulnerabilities
-
-  * XSS
-  * SQL Injection
-
- * Errors
-
-  * ExceptionInInitializerError
-  * NoClassDefFoundError
-  * OutOfMemoryError (Java heap space) 
-  * OutOfMemoryError (Requested array size exceeds VM limit)
-  * OutOfMemoryError (unable to create new native thread)
-  * OutOfMemoryError (GC overhead limit exceeded)
-  * OutOfMemoryError (PermGen space)
-  * OutOfMemoryError (Direct buffer memory)
-  * StackOverflowError
-  * UnsatisfiedLinkError
-
- * Others
-
-  * Integer Overflow
-  * Round Off Error
-  * Loss of Trailing Digits
