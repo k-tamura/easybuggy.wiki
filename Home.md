@@ -10,7 +10,7 @@
   * Endless Waiting Process
   * Infinite Loop
   * Redirect Loop
-  * JVM Crash (EXCEPTION_ACCESS_VIOLATION) 
+  * JVM Crash
   * Network Socket Leak
   * Database Connection Leak
   * File Descriptor Leak 
