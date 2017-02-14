@@ -130,4 +130,53 @@ JDWP exit error AGENT_ERROR_TRANSPORT_INIT(197): No transports initialized [debu
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
 ```
 
+or
+
+```
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-clean-plugin:2.5:clean (default-clean) on project easybuggy: Failed to clean project: Failed to delete C:\Users\ktamura\git\easybuggy\target\easybuggy-1-SNAPSHOT\WEB-INF\lib\t
+log-1.1.jar -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-clean-plugin:2.5:clean (default-clean) on project easybuggy: Failed to clean project: Failed to delete C:\Users\ktamura\git\eas
+ggy\target\easybuggy-1-SNAPSHOT\WEB-INF\lib\tinylog-1.1.jar
+        at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:216)
+        at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:153)
+        at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:145)
+        at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:116)
+        at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:80)
+        at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+        at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:120)
+        at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:347)
+        at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:154)
+        at org.apache.maven.cli.MavenCli.execute(MavenCli.java:584)
+        at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:213)
+        at org.apache.maven.cli.MavenCli.main(MavenCli.java:157)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+        at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+        at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+        at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+Caused by: org.apache.maven.plugin.MojoExecutionException: Failed to clean project: Failed to delete C:\Users\ktamura\git\easybuggy\target\easybuggy-1-SNAPSHOT\WEB-INF\lib\tinylog-1.1.jar
+        at org.apache.maven.plugin.clean.CleanMojo.execute(CleanMojo.java:215)
+        at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:132)
+        at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+        ... 19 more
+Caused by: java.io.IOException: Failed to delete C:\Users\ktamura\git\easybuggy\target\easybuggy-1-SNAPSHOT\WEB-INF\lib\tinylog-1.1.jar
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:249)
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:191)
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:158)
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:158)
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:158)
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:158)
+        at org.apache.maven.plugin.clean.Cleaner.delete(Cleaner.java:117)
+        at org.apache.maven.plugin.clean.CleanMojo.execute(CleanMojo.java:193)
+        ... 21 more
+[ERROR]
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+```
+
 then you should kill a java process (using task manager).
