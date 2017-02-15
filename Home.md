@@ -179,4 +179,4 @@ Caused by: java.io.IOException: Failed to delete C:\Users\ktamura\git\easybuggy\
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
 ```
 
-then you should kill a java process (using task manager).
+then you should kill a java process (using task manager) or click the link of "JVM crash" in the main page :sweat_smile:
