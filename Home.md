@@ -181,3 +181,14 @@ Caused by: java.io.IOException: Failed to delete C:\Users\ktamura\git\easybuggy\
 ```
 
 then you should kill a java process (using task manager) or click the link of "JVM crash" in the main page :sweat_smile:
+
+## Road map
+
+* EasyBuggy 2.0.0 (2017 Summer)
+
+  * Classloader Leak
+  * Stop the World
+  * JVM Crash (SIGSEGV)
+  * JVM Crash (EXCEPTION_ACCESS_VIOLATION)
+  * JVM Crash (EXCEPTION_STACK_OVERFLOW)
+  * Infinite Recursion SQL
