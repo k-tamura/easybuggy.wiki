@@ -20,6 +20,7 @@
   * XSS
   * SQL Injection
   * LDAP Injection
+  * Code Injection
 
  * Errors
 
