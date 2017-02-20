@@ -10,10 +10,12 @@
   * Endless Waiting Process
   * Infinite Loop
   * Redirect Loop
+  * Forward Loop
   * JVM Crash
   * Network Socket Leak
   * Database Connection Leak
   * File Descriptor Leak 
+  * Thread Leak 
 
  * Vulnerabilities
 
@@ -34,6 +36,10 @@
   * OutOfMemoryError (Direct buffer memory)
   * StackOverflowError
   * UnsatisfiedLinkError
+
+ * Performance
+
+  * Slow Regular Expression Parsing
 
  * Others
 
