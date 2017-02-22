@@ -16,6 +16,7 @@
   * Database Connection Leak
   * File Descriptor Leak 
   * Thread Leak 
+  * Mojibake
 
  * Vulnerabilities
 
