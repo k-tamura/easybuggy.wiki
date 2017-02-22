@@ -49,6 +49,10 @@
   * Truncation Error
   * Loss of Trailing Digits
 
+## Screenshot (browser language: Japanese)
+
+![how2dev](https://github.com/k-tamura/test/blob/master/mainPage.png)
+
 ## To develop on eclipse:
 
 ```bash
@@ -202,3 +206,17 @@ then you should kill the EasyBuggy (java) process (using task manager) or click 
   * JVM Crash (EXCEPTION_ACCESS_VIOLATION)
   * JVM Crash (EXCEPTION_STACK_OVERFLOW)
   * Infinite Recursion SQL
+
+## To develop quickly on terminal:
+
+```bash
+git clone https://github.com/k-tamura/easybuggy
+cd easybuggy
+cp src/main/java/org/t246osslab/easybuggy/TestServlet.java src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java
+grep -l "Test" src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java | xargs perl -i -pe "s/Test/New/g"
+grep -l "test" src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java | xargs perl -i -pe "s/test/new/g"
+vi src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java
+mvn clean install exec:exec
+curl http://localhost:8080/new
+```
+![how2dev](https://github.com/k-tamura/test/blob/master/how2dev.gif)
