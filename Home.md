@@ -197,6 +197,7 @@ then you should kill the EasyBuggy (java) process (using task manager) or click 
   * False Sharing
   * Classloader Leak
   * Stop the World
+  * Humongous Allocation Failure
   * JVM Crash (SIGSEGV)
   * JVM Crash (EXCEPTION_ACCESS_VIOLATION)
   * JVM Crash (EXCEPTION_STACK_OVERFLOW)
