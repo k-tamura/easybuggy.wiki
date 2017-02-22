@@ -194,6 +194,7 @@ then you should kill the EasyBuggy (java) process (using task manager) or click 
 
 * EasyBuggy 2.0.0 (2017 Summer)
 
+  * False Sharing
   * Classloader Leak
   * Stop the World
   * JVM Crash (SIGSEGV)
