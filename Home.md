@@ -206,6 +206,7 @@ then you should kill the EasyBuggy (java) process (using task manager) or click 
   * JVM Crash (EXCEPTION_ACCESS_VIOLATION)
   * JVM Crash (EXCEPTION_STACK_OVERFLOW)
   * Infinite Recursion SQL
+  * Open Redirect
 
 ## To develop quickly on terminal:
 
