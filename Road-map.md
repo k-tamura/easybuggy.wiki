@@ -1,6 +1,10 @@
-## Road map
+* EasyBuggy 1.3.0 (2017 Summer)
 
-* EasyBuggy 2.0.0 (2017 Summer)
+  * Unrestricted Upload
+  * Unrestricted login page
+  * CSS injection
+
+* EasyBuggy 2.0.0 (2017 Autumn)
 
   * False Sharing
   * Classloader Leak
@@ -11,6 +15,3 @@
   * JVM Crash (EXCEPTION_STACK_OVERFLOW)
   * Infinite Recursion SQL
   * Open Redirect
-  * Unrestricted Upload
-  * Unrestricted login page
-  * CSS injection
