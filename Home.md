@@ -48,7 +48,3 @@
   * Round Off Error
   * Truncation Error
   * Loss of Trailing Digits
-
-## Screenshot (browser language: Japanese)
-
-![how2dev](https://github.com/k-tamura/test/blob/master/mainPage.png)
