@@ -207,6 +207,8 @@ then you should kill the EasyBuggy (java) process (using task manager) or click 
   * JVM Crash (EXCEPTION_STACK_OVERFLOW)
   * Infinite Recursion SQL
   * Open Redirect
+  * Unrestricted Upload
+  * Unrestricted login page
   * CSS injection
 
 ## To develop quickly on terminal:
