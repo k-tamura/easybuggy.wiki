@@ -1,5 +1,3 @@
-## Screenshot 
-
 EasyBuggy supports two languages, English and Japanese.
 
 ***
