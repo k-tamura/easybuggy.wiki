@@ -1,5 +1,3 @@
-## Trouble shooting
-
 EasyBuggy may not work correctly on Windows.
 
 * If you get the following error,
