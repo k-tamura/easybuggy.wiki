@@ -24,6 +24,7 @@
   * SQL Injection
   * LDAP Injection
   * Code Injection
+  * Unrestricted File Upload
 
  * Errors
 
