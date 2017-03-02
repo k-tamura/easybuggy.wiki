@@ -1,6 +1,8 @@
 * EasyBuggy 1.3.0 (2017 Summer)
 
   * Unrestricted Upload
+    * Image Library Flaw Exploited
+    * File Space Denial of Service 
   * Unrestricted login page
   * CSS injection
 
