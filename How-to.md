@@ -40,7 +40,9 @@ ${CATALINA_HOME}/bin/startup.sh
 * Host: localhost
 * Port: 9009
 
-## To develop quickly on terminal:
+***
+
+## [Extra] To develop quickly on terminal:
 
 ```bash
 git clone https://github.com/k-tamura/easybuggy
