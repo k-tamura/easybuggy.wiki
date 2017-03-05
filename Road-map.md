@@ -4,6 +4,8 @@
     * Image Library Flaw Exploited
     * File Space Denial of Service 
   * Unrestricted login page
+    * Open Redirect
+    * HTTP Header Injection
   * CSS injection
 
 * EasyBuggy 2.0.0 (2017 Autumn)
@@ -16,4 +18,4 @@
   * JVM Crash (EXCEPTION_ACCESS_VIOLATION)
   * JVM Crash (EXCEPTION_STACK_OVERFLOW)
   * Infinite Recursion SQL
-  * Open Redirect
+  * Insufficient OAuth 2.0 / OpenID Connect implementation
