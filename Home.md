@@ -25,6 +25,7 @@
   * LDAP Injection
   * Code Injection
   * Unrestricted File Upload
+  * Open Redirect
 
  * Errors
 
