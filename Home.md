@@ -26,6 +26,7 @@
   * Code Injection
   * Unrestricted File Upload
   * Open Redirect
+  * Brute-force attack
 
  * Errors
 
