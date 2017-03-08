@@ -7,6 +7,7 @@
     * Open Redirect
     * HTTP Header Injection
   * CSS injection
+  * OGNL Expression Injection
 
 * EasyBuggy 2.0.0 (2017 Autumn)
 
