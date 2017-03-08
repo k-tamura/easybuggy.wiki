@@ -24,6 +24,7 @@
   * SQL Injection
   * LDAP Injection
   * Code Injection
+  * OS Command Injection (OGNL Expression Injection)
   * Unrestricted File Upload
   * Open Redirect
   * Brute-force Attack
