@@ -28,6 +28,7 @@
   * Unrestricted File Upload
   * Open Redirect
   * Brute-force Attack
+  * Dangerous File Inclusion
 
  * Errors
 
