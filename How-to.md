@@ -42,6 +42,10 @@ ${CATALINA_HOME}/bin/startup.sh
 
 ***
 
+## [Extra] To speed up development:
+
+If you can speed up development, please comment out Payara Micro sections in pom.xml.
+
 ## [Extra] To develop quickly on terminal:
 
 ```bash
