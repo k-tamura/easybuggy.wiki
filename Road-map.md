@@ -8,6 +8,7 @@
     * HTTP Header Injection
   * CSS injection
   * OGNL Expression Injection
+  * Cross-Site Request Forgery
 
 * EasyBuggy 2.0.0 (2017 Autumn)
 
