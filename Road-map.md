@@ -7,6 +7,7 @@
   * Unrestricted login page
     * Open Redirect
     * HTTP Header Injection
+    * Brute-force Attack
   * CSS injection
   * OGNL Expression Injection
   * Cross-Site Request Forgery
