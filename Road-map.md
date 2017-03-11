@@ -11,7 +11,7 @@
   * OGNL Expression Injection
   * Cross-Site Request Forgery
 
-* EasyBuggy 2.0.0 (2017 Autumn)
+* EasyBuggy 2.0.0 (2017 Winter)
 
   * False Sharing
   * Classloader Leak
