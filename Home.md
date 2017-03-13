@@ -25,7 +25,8 @@
   * LDAP Injection
   * Code Injection
   * OS Command Injection (OGNL Expression Injection)
-  * Unrestricted File Upload
+  * Extension Unrestricted File Upload
+  * Size Unrestricted File Upload
   * Open Redirect
   * Brute-force Attack
   * Dangerous File Inclusion
