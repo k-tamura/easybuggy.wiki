@@ -12,7 +12,7 @@
   * OGNL Expression Injection
   * Cross-Site Request Forgery
   * Directory Traversal
-  * Unintentional File Disclosure
+  * Unintended File Disclosure
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
