@@ -1,6 +1,6 @@
 ## EasyBuggy can reproduce:
 
- * Troubles
+* Troubles
 
   * Memory Leak (Java heap space)
   * Memory Leak (PermGen space)
@@ -18,7 +18,7 @@
   * Thread Leak 
   * Mojibake
 
- * Vulnerabilities
+* Vulnerabilities
 
   * XSS
   * SQL Injection
@@ -30,8 +30,9 @@
   * Open Redirect
   * Brute-force Attack
   * Dangerous File Inclusion
+  * Unintended File Disclosure
 
- * Errors
+* Errors
 
   * ExceptionInInitializerError
   * NoClassDefFoundError
@@ -44,11 +45,11 @@
   * StackOverflowError
   * UnsatisfiedLinkError
 
- * Performance
+* Performance
 
   * Slow Regular Expression Parsing
 
- * Others
+* Others
 
   * Integer Overflow
   * Round Off Error
