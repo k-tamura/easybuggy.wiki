@@ -11,6 +11,8 @@
   * CSS injection
   * OGNL Expression Injection
   * Cross-Site Request Forgery
+  * Directory Traversal
+  * Unintentional File Disclosure
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
