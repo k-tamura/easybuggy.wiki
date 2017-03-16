@@ -29,6 +29,7 @@
   * Size Unrestricted File Upload
   * Open Redirect
   * Brute-force Attack
+  * Verbose Login Error Messages
   * Dangerous File Inclusion
   * Unintended File Disclosure
   * CSRF (Cross-Site Request Forgery)
