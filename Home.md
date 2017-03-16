@@ -31,6 +31,7 @@
   * Brute-force Attack
   * Dangerous File Inclusion
   * Unintended File Disclosure
+  * CSRF
 
 * Errors
 
