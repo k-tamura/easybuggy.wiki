@@ -20,7 +20,7 @@
 
 * Vulnerabilities
 
-  * XSS
+  * XSS (Cross-Site Scripting)
   * SQL Injection
   * LDAP Injection
   * Code Injection
@@ -31,7 +31,7 @@
   * Brute-force Attack
   * Dangerous File Inclusion
   * Unintended File Disclosure
-  * CSRF
+  * CSRF (Cross-Site Request Forgery)
 
 * Errors
 
