@@ -8,6 +8,7 @@
     * Open Redirect
     * HTTP Header Injection
     * Brute-force Attack
+    * Replay Attack
   * CSS injection
   * OGNL Expression Injection
   * Cross-Site Request Forgery
