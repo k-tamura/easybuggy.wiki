@@ -1,19 +1,20 @@
 * EasyBuggy 1.3.0 (2017 Summer)
 
   * Unrestricted Upload
-    * Upload File Execution
-    * File Space Denial of Service 
+    * Upload File Execution (implemented)
+    * File Space Denial of Service (implemented)
     * Image Library Flaw Exploited
   * Unrestricted login page
-    * Open Redirect
+    * Open Redirect (implemented)
     * HTTP Header Injection
-    * Brute-force Attack
+    * Brute-force Attack (implemented)
     * Replay Attack
   * CSS injection
-  * OGNL Expression Injection
-  * Cross-Site Request Forgery
+  * OGNL Expression Injection (implemented)
+  * Cross-Site Request Forgery (implemented)
   * Directory Traversal
-  * Unintended File Disclosure
+  * Unintended File Disclosure (implemented)
+  * Clickjacking
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
