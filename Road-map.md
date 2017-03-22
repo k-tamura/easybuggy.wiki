@@ -14,7 +14,7 @@
   * Cross-Site Request Forgery (implemented)
   * Directory Traversal
   * Unintended File Disclosure (implemented)
-  * Clickjacking
+  * Clickjacking (implemented)
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
