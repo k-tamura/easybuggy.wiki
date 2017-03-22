@@ -21,6 +21,7 @@
   * Round Off Error
   * Truncation Error
   * Loss of Trailing Digits
+  * Clickjacking
 
 * Vulnerabilities
 
