@@ -21,7 +21,6 @@
   * Round Off Error
   * Truncation Error
   * Loss of Trailing Digits
-  * Clickjacking
 
 * Vulnerabilities
 
@@ -38,6 +37,7 @@
   * Dangerous File Inclusion
   * Unintended File Disclosure
   * CSRF (Cross-Site Request Forgery)
+  * Clickjacking
 
 * Performance
 
