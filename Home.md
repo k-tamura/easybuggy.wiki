@@ -17,6 +17,10 @@
   * File Descriptor Leak 
   * Thread Leak 
   * Mojibake
+  * Integer Overflow
+  * Round Off Error
+  * Truncation Error
+  * Loss of Trailing Digits
 
 * Vulnerabilities
 
@@ -34,6 +38,10 @@
   * Unintended File Disclosure
   * CSRF (Cross-Site Request Forgery)
 
+* Performance
+
+  * Slow Regular Expression Parsing
+
 * Errors
 
   * ExceptionInInitializerError
@@ -47,13 +55,3 @@
   * StackOverflowError
   * UnsatisfiedLinkError
 
-* Performance
-
-  * Slow Regular Expression Parsing
-
-* Others
-
-  * Integer Overflow
-  * Round Off Error
-  * Truncation Error
-  * Loss of Trailing Digits
