@@ -15,7 +15,9 @@
   * Directory Traversal
   * Unintended File Disclosure (implemented)
   * Clickjacking (implemented)
-  * Content-Type sniffing
+  * Content-Type Sniffing
+  * Session Hijacking
+  * Session Fixation
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
