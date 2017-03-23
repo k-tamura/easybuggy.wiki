@@ -18,6 +18,8 @@
   * Content-Type Sniffing
   * Session Hijacking
   * Session Fixation
+  * HTTP Response Splitting
+  * Mail Header Injection
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
