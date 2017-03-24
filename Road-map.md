@@ -12,7 +12,7 @@
   * CSS injection
   * OGNL Expression Injection (implemented)
   * Cross-Site Request Forgery (implemented)
-  * Directory Traversal
+  * Directory Traversal (implemented)
   * Unintended File Disclosure (implemented)
   * Clickjacking (implemented)
   * Content-Type Sniffing
