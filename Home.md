@@ -35,6 +35,7 @@
   * Brute-force Attack
   * Verbose Login Error Messages
   * Dangerous File Inclusion
+  * Directory Traversal
   * Unintended File Disclosure
   * CSRF (Cross-Site Request Forgery)
   * Clickjacking
