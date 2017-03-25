@@ -43,6 +43,7 @@
 * Performance
 
   * Slow Regular Expression Parsing
+  * Delay of creating string due to +(plus) operator
 
 * Errors
 
