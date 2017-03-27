@@ -11,6 +11,7 @@
     * Replay Attack
   * CSS injection
   * OGNL Expression Injection (implemented)
+  * Mail Header Injection (implemented)
   * Cross-Site Request Forgery (implemented)
   * Directory Traversal (implemented)
   * Unintended File Disclosure (implemented)
@@ -19,7 +20,6 @@
   * Session Hijacking
   * Session Fixation
   * HTTP Response Splitting
-  * Mail Header Injection
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
