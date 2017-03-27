@@ -29,6 +29,7 @@
   * LDAP Injection
   * Code Injection
   * OS Command Injection (OGNL Expression Injection)
+  * Mail Header Injection
   * Extension Unrestricted File Upload
   * Size Unrestricted File Upload
   * Open Redirect
