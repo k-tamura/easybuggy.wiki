@@ -48,6 +48,7 @@
 
 * Errors
 
+  * AssertionError
   * ExceptionInInitializerError
   * FactoryConfigurationError
   * GenericSignatureFormatError
