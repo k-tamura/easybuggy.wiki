@@ -41,7 +41,7 @@
   * CSRF (Cross-Site Request Forgery)
   * Clickjacking
 
-* Performance
+* Performance Degradation
 
   * Slow Regular Expression Parsing
   * Delay of creating string due to +(plus) operator
