@@ -50,6 +50,7 @@
 
   * ExceptionInInitializerError
   * FactoryConfigurationError
+  * GenericSignatureFormatError
   * NoClassDefFoundError
   * OutOfMemoryError (Java heap space) 
   * OutOfMemoryError (Requested array size exceeds VM limit)
@@ -58,5 +59,6 @@
   * OutOfMemoryError (PermGen space)
   * OutOfMemoryError (Direct buffer memory)
   * StackOverflowError
+  * TransformerFactoryConfigurationError
   * UnsatisfiedLinkError
 
