@@ -49,6 +49,7 @@
 * Errors
 
   * ExceptionInInitializerError
+  * FactoryConfigurationError
   * NoClassDefFoundError
   * OutOfMemoryError (Java heap space) 
   * OutOfMemoryError (Requested array size exceeds VM limit)
