@@ -6,7 +6,6 @@
     * Image Library Flaw Exploited
   * Unrestricted login page
     * Open Redirect (implemented)
-    * HTTP Header Injection
     * Brute-force Attack (implemented)
     * Replay Attack
   * CSS injection
@@ -19,6 +18,7 @@
   * Content-Type Sniffing
   * Session Hijacking
   * Session Fixation
+  * HTTP Header Injection
   * HTTP Response Splitting
   * Null Byte Injection
 
