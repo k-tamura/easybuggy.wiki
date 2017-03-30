@@ -20,6 +20,7 @@
   * Session Hijacking
   * Session Fixation
   * HTTP Response Splitting
+  * Null Byte Injection
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
