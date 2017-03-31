@@ -11,6 +11,7 @@
   * CSS injection
   * OGNL Expression Injection (implemented)
   * Mail Header Injection (implemented)
+  * Null Byte Injection (implemented)
   * Cross-Site Request Forgery (implemented)
   * Directory Traversal (implemented)
   * Unintended File Disclosure (implemented)
@@ -20,7 +21,6 @@
   * Session Fixation
   * HTTP Header Injection
   * HTTP Response Splitting
-  * Null Byte Injection
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
