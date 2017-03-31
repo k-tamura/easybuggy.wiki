@@ -30,6 +30,7 @@
   * Code Injection
   * OS Command Injection (OGNL Expression Injection)
   * Mail Header Injection
+  * Null Byte Injection
   * Extension Unrestricted File Upload
   * Size Unrestricted File Upload
   * Open Redirect
