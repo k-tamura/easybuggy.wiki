@@ -40,6 +40,7 @@
   * Directory Traversal
   * Unintended File Disclosure
   * CSRF (Cross-Site Request Forgery)
+  * XXE (XML External Entity)
   * Clickjacking
 
 * Performance Degradation
