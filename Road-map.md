@@ -16,13 +16,13 @@
   * Directory Traversal (implemented)
   * Unintended File Disclosure (implemented)
   * Clickjacking (implemented)
+  * XXE: XML External Entity (implemented)
+  * XEE: Xml Entity Expansion
   * Content-Type Sniffing
   * Session Hijacking
   * Session Fixation
   * HTTP Header Injection
   * HTTP Response Splitting
-  * XXE: XML External Entity
-  * XEE: Xml Entity Expansion
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
