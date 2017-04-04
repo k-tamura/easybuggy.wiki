@@ -17,7 +17,7 @@
   * Unintended File Disclosure (implemented)
   * Clickjacking (implemented)
   * XXE: XML External Entity (implemented)
-  * XEE: Xml Entity Expansion
+  * XEE: Xml Entity Expansion (implemented)
   * Content-Type Sniffing
   * Session Hijacking
   * Session Fixation
