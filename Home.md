@@ -48,6 +48,7 @@
 
   * Slow Regular Expression Parsing
   * Delay of creating string due to +(plus) operator
+  * Delay due to unnecessary object creation
 
 * Errors
 
