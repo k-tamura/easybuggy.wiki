@@ -1,4 +1,4 @@
-EasyBuggy may not work correctly on Windows.
+EasyBuggy 1.0.x - 1.2.x may not work correctly on Windows. Please use 1.3.0 or later.
 
 * If you get the following error,
 ```
