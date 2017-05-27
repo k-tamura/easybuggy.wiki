@@ -10,13 +10,13 @@ mvn eclipse:eclipse
 mvn package
 ```
 
-## To start by mvn command (w/ embedded Jettty):
+## To start by mvn command:
 
 ```bash
 mvn clean install exec:exec
 ```
 
-## To start by runnable jar (w/ Payara micro):
+## To start by runnable jar:
 
 ```bash
 java -jar easybuggy.jar
@@ -41,10 +41,6 @@ ${CATALINA_HOME}/bin/startup.sh
 * Port: 9009
 
 ***
-
-## [Extra] To speed up development:
-
-If you can speed up development, please comment out Payara Micro sections in pom.xml.
 
 ## [Extra] To develop quickly on terminal:
 
