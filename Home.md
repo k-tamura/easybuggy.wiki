@@ -35,6 +35,7 @@
   * Size Unrestricted File Upload
   * Open Redirect
   * Brute-force Attack
+  * Session Fixation Attacks
   * Verbose Login Error Messages
   * Dangerous File Inclusion
   * Directory Traversal
