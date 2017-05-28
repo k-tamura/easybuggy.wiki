@@ -18,9 +18,9 @@
   * Clickjacking (implemented)
   * XXE: XML External Entity (implemented)
   * XEE: Xml Entity Expansion (implemented)
+  * Session Fixation (implemented)
   * Content-Type Sniffing
   * Session Hijacking
-  * Session Fixation
   * HTTP Header Injection
   * HTTP Response Splitting
   * Http Parameter Pollution
