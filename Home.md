@@ -5,8 +5,8 @@
   * Memory Leak (Java heap space)
   * Memory Leak (PermGen space)
   * Memory Leak (C heap space)
-  * Dead Lock (Java)
-  * Dead Lock (SQL)
+  * Deadlock (Java)
+  * Deadlock (SQL)
   * Endless Waiting Process
   * Infinite Loop
   * Redirect Loop
