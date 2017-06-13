@@ -1,4 +1,4 @@
-* EasyBuggy 1.3.0 (2017 Summer)
+* EasyBuggy 1.4.0 (2017 Summer)
 
   * Unrestricted Upload
     * Upload File Execution (implemented)
