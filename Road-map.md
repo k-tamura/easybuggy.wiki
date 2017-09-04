@@ -23,7 +23,7 @@
   * Session Hijacking
   * HTTP Header Injection
   * HTTP Response Splitting
-  * Http Parameter Pollution
+  * HTTP Parameter Pollution
 
 * EasyBuggy 2.0.0 (2017 Winter)
 
