@@ -19,7 +19,6 @@
 
 * EasyBuggy 1.4.0 (2017 Fall)
 
-  * Image Library Flaw Exploited
   * Replay Attack
   * CSS injection
   * Content-Type Sniffing
