@@ -1,24 +1,27 @@
-* EasyBuggy 1.4.0 (2017 Summer)
+* EasyBuggy 1.3.5 (2017 Summer released)
 
   * Unrestricted Upload
-    * Upload File Execution (implemented)
-    * File Space Denial of Service (implemented)
-    * Image Library Flaw Exploited
+    * Upload File Execution
+    * File Space Denial of Service
   * Unrestricted login page
-    * Open Redirect (implemented)
-    * Brute-force Attack (implemented)
-    * Replay Attack
+    * Open Redirect
+    * Brute-force Attack
+  * OGNL Expression Injection
+  * Mail Header Injection
+  * Null Byte Injection
+  * Cross-Site Request Forgery
+  * Directory Traversal
+  * Unintended File Disclosure
+  * Clickjacking
+  * XXE: XML External Entity
+  * XEE: Xml Entity Expansion
+  * Session Fixation
+
+* EasyBuggy 1.4.0 (2017 Fall)
+
+  * Image Library Flaw Exploited
+  * Replay Attack
   * CSS injection
-  * OGNL Expression Injection (implemented)
-  * Mail Header Injection (implemented)
-  * Null Byte Injection (implemented)
-  * Cross-Site Request Forgery (implemented)
-  * Directory Traversal (implemented)
-  * Unintended File Disclosure (implemented)
-  * Clickjacking (implemented)
-  * XXE: XML External Entity (implemented)
-  * XEE: Xml Entity Expansion (implemented)
-  * Session Fixation (implemented)
   * Content-Type Sniffing
   * Session Hijacking
   * HTTP Header Injection
