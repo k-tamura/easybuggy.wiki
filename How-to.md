@@ -1,6 +1,7 @@
 ## To develop on eclipse:
 
 ```bash
+mvn dependency:sources
 mvn eclipse:eclipse
 ```
 
@@ -39,6 +40,10 @@ java -jar easybuggy.jar -httpPort=7777
 cp ROOT.war ${CATALINA_HOME}/webapps/
 ${CATALINA_HOME}/bin/startup.sh
 ```
+
+## To stop:
+
+Click <kbd>Ctrl</kbd>+<kbd>C</kbd> or access to `http://localhost:8080/exit`
 
 ## To attach a remote debugger:
 
