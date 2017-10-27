@@ -1,3 +1,5 @@
+![logo](https://raw.githubusercontent.com/wiki/k-tamura/easybuggy/images/mov_eb.gif)
+
 * EasyBuggy 1.3.5 (2017 Summer released)
 
   * Unrestricted Upload
