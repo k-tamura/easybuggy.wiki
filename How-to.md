@@ -14,7 +14,7 @@ mvn package
 ## To start by mvn command:
 
 ```bash
-mvn clean install exec:exec
+mvn clean install
 ```
 
 ## To start by runnable jar:
@@ -62,7 +62,6 @@ cp src/main/java/org/t246osslab/easybuggy/TestServlet.java src/main/java/org/t24
 grep -l "Test" src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java | xargs perl -i -pe "s/Test/New/g"
 grep -l "test" src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java | xargs perl -i -pe "s/test/new/g"
 vi src/main/java/org/t246osslab/easybuggy/exceptions/NewServlet.java
-mvn clean install exec:exec
+mvn clean install
 curl http://localhost:8080/new
 ```
-![how2dev](https://github.com/k-tamura/test/blob/master/how2dev.gif)
