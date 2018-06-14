@@ -34,6 +34,12 @@ w/ JVM options:
 java -jar easybuggy.jar -httpPort=7777
 ```
 
+## To overwrite properties:
+
+```bash
+java -jar easybuggy.jar -Dspring.mail.host=192.168.1.2 -Dspring.mail.port=9925
+```
+
 ## To start on another container, for example Tomcat:
 
 ```bash
