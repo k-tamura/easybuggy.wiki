@@ -19,7 +19,7 @@
   * XEE: Xml Entity Expansion
   * Session Fixation
 
-* EasyBuggy 1.4.0 (2017 Fall)
+* EasyBuggy 1.4.0
 
   * Replay Attack
   * CSS injection
@@ -28,8 +28,9 @@
   * HTTP Header Injection
   * HTTP Response Splitting
   * HTTP Parameter Pollution
+  * Cross Site Tracing (XST)
 
-* EasyBuggy 2.0.0 (2017 Winter)
+* EasyBuggy 2.0.0
 
   * False Sharing
   * Classloader Leak
