@@ -34,6 +34,7 @@
 
   * Thread Livelock
   * Thread Starvation
+  * Using Non-Thread-Safe Class (For example, SimpleDateFormat)
   * False Sharing
   * Classloader Leak
   * Stop the World
