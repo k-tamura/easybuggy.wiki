@@ -32,6 +32,8 @@
 
 * EasyBuggy 2.0.0
 
+  * Thread Livelock
+  * Thread Starvation
   * False Sharing
   * Classloader Leak
   * Stop the World
